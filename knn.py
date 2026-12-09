@@ -1,5 +1,5 @@
 # knn.py
-# Completed by:
+# Completed by: Miles Smith
 import csv
 from dataclasses import dataclass
 from pathlib import Path
